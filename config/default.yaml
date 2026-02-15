@@ -1,0 +1,35 @@
+# Default evaluation configuration
+#
+# These values mirror the defaults from the robomimic run_trained_agent.py
+# script. Override them via CLI flags or by editing this file.
+
+evaluation:
+  # Number of rollout episodes
+  n_rollouts: 27
+
+  # Maximum horizon per episode (null = use value from checkpoint config)
+  horizon: null
+
+  # Random seed for reproducibility (null = no fixed seed)
+  seed: null
+
+rendering:
+  # On-screen rendering (requires display; incompatible with video_path)
+  render: false
+
+  # Camera name(s) used for rendering
+  camera_names:
+    - agentview
+
+  # Record a video frame every N environment steps
+  video_skip: 5
+
+export:
+  # Path for video output (null = no video)
+  video_path: null
+
+  # Path for HDF5 dataset output (null = no dataset)
+  dataset_path: null
+
+  # Include high-dimensional observations in the HDF5 output
+  dataset_obs: false
